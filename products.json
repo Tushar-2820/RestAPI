@@ -1,0 +1,54 @@
+[
+    {
+        "name": "iphone 13",
+        "price": "300",
+        "feature": false,
+        "company": "apple"
+    },
+    {
+        "name": "F11",
+        "price": "30",
+        "company": "samsung"
+    },
+    {
+        "name": "reno",
+        "price": "50",
+        "feature": true,
+        "company": "oppo"
+    },
+    {
+        "name": "F12",
+        "price": "300",
+        "company": "samsung"
+    },
+    {
+        "name": "iphone 13 pro max",
+        "price": "500",
+        "feature": true,
+        "company": "apple"
+    },
+    {
+        "name": "iphone 16",
+        "price": "300",
+        "feature": true,
+        "company": "apple"
+    },
+    {
+        "name": "S25",
+        "price": "300",
+        "feature": false,
+        "company": "samsung"
+    },
+    {
+        "name": "E16",
+        "price": "30",
+        "feature": true,
+        "company": "vivo"
+    },
+    {
+        "name": "reno2",
+        "price": "300",
+        "feature": true,
+        "company": "oppo"
+    }
+]
